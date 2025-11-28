@@ -1,59 +1,36 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;" />
-</h1>
-
 <div align="center">
-  <a href="https://wakatime.com/@018b4f28-8415-4fbc-a819-b4dd1d7a71be">
-    <img src="https://wakatime.com/badge/user/018b4f28-8415-4fbc-a819-b4dd1d7a71be.svg" alt="Total time coded since Oct 20 2023" />
-  </a>
-  <a href="https://owen3456.xyz">
-    <img src="https://img.shields.io/badge/owen3456.xyz-Visit-blue" alt="Visit" />
-  </a>
+
+# Owen
+
+Cybersecurity student based in England
+
+[owen3456.xyz](https://owen3456.xyz) • [contact@owen3456.xyz](mailto:contact@owen3456.xyz)
+
 </div>
 
-<div align="center">
-  <h3>🎓 Student from England | 🔐 Currently Studying Cybersecurity</h3>
-</div>
+---
 
-<br><br>
+### About
 
-## 📊 Stats & Activity
+I am a student in the UK, currently studying cybersecurity.
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Owen-3456&theme=github_dark&show_icons=true&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Owen-3456&theme=github-dark&hide_border=true" />
-</div>
+### Stack
 
-<div align="center">
-  <img width="70%" src="https://github-readme-stats.vercel.app/api/wakatime?username=Owen3456&theme=github_dark&layout=compact&hide_border=true" />
-</div>
+```
+Languages    HTML, CSS, JavaScript, PHP, Python, PowerShell
+Tools        VSCode, Git, Docker, Linux
+```
+
+---
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Owen-3456&theme=github-compact&hide_border=true" />
-</div>
 
-<br><br>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Owen-3456&theme=github-compact&hide_border=true)
 
-## 🛠️ Skills and Technologies
+<!-- 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Owen-3456&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true)
 
-### Programming Languages
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,powershell">
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Owen-3456&layout=compact&theme=transparent&hide_border=true)
+-->
 
-### Tools
-<img src="https://skillicons.dev/icons?i=vscode,git,github,docker,linux,windows">
-
-<br><br>
-
-## 🤝 Contact Me
-
-<div align="center">
-  <a href="https://discord.com/users/374960413583998977">
-    <img src="https://skillicons.dev/icons?i=discord" alt="Discord" />
-  </a>
-  <a href="mailto:contact@owen3456.xyz">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
-  </a>
-  <a href="https://github.com/Owen-3456">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
 </div>
