@@ -1,12 +1,10 @@
-<a href="https://wakatime.com/@018b4f28-8415-4fbc-a819-b4dd1d7a71be"><img src="https://wakatime.com/badge/user/018b4f28-8415-4fbc-a819-b4dd1d7a71be.svg" alt="Total time coded since Oct 20 2023" /></a>
-
 <div align="center">
 
 # Owen
 
-Cybersecurity student based in England
+Cybersecurity student in England
 
-[owen3456.xyz](https://owen3456.xyz) • [contact@owen3456.xyz](mailto:contact@owen3456.xyz)
+[owen3456.xyz](https://owen3456.xyz) · [contact@owen3456.xyz](mailto:contact@owen3456.xyz)
 
 </div>
 
@@ -14,25 +12,18 @@ Cybersecurity student based in England
 
 ### About
 
-I am a student in the UK, currently studying cybersecurity.
+I'm studying cybersecurity at university. Outside of that I'm interested in self-hosting and I run a home server
 
 ### Stack
 
 ```
-Languages    HTML, CSS, JavaScript, PHP, Python, PowerShell
-Tools        VSCode, Git, Docker, Linux
+Languages    Python, Go, PowerShell, Bash, PHP, JavaScript, Typst
+Tools        Linux, Docker, Git, VSCode
+Interests    Security, self-hosting, automation
 ```
-
----
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Owen-3456&theme=github-compact&hide_border=true)
-
-<!-- 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Owen-3456&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Owen-3456&layout=compact&theme=transparent&hide_border=true)
--->
+<a href="https://wakatime.com/@018b4f28-8415-4fbc-a819-b4dd1d7a71be"><img src="https://wakatime.com/badge/user/018b4f28-8415-4fbc-a819-b4dd1d7a71be.svg" alt="Total time coded since Oct 20 2023" /></a>
 
 </div>
